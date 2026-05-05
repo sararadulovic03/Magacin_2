@@ -13,5 +13,8 @@ public class KucnaHemija extends Artikl{
 		this.datum = datum;
 	}
 	
-	
+	@Override
+	public String toString() {
+		return "Kucna hemija: " + super.toString() + "datum: " + datum;
+	}
 }
