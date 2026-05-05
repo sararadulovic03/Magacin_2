@@ -9,8 +9,10 @@ public class KucnaHemija extends Artikl{
 		return datum;
 	}
 
-	public void setDatum(LocalDate datum) {
-		this.datum = datum;
+	public void setDatum(LocalDate datum) throws Exception {
+		if (datum.isBefore(LocalDate.now())) {
+			throw new Exception("Rok trajanja ne sme da bude iz proslosti");
+		}
 	}
 	
 	@Override
